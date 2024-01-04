@@ -1,7 +1,7 @@
 멋사 8기 바닐라프로젝트 2조 정가네입니다. 
 
-<details>
 ## 주간 회의
+<details>
 <summary>📝 1주차 주간 회고</summary>
 <div markdown="1">
 
