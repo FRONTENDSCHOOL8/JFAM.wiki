@@ -1,5 +1,5 @@
 Welcome to the JFAM wiki!
-// __Sidebar-WeView.md
+//
 
 <details>
 <summary>📝 1주차 주간 회고</summary>
