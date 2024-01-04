@@ -1,5 +1,8 @@
 멋사 8기 바닐라프로젝트 2조 정가네입니다. 
 
+## 주요링크
+노션 페이지 : [링크](https://www.notion.so/2-643cea5b569b4b34b5737cae1371a4bf)
+
 ## 주간 회의
 <details>
 <summary>📝 1주차 주간 회고</summary>
