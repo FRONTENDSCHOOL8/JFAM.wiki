@@ -1,5 +1,4 @@
 Welcome to the JFAM wiki!
-//
 
 <details>
 <summary>📝 1주차 주간 회고</summary>
