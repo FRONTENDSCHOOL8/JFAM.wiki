@@ -8,6 +8,33 @@
 |정현주|마일스톤|메인페이지|
 |정예슬|기록|랜딩페이지|
 
+## 회의기록
+<details>
+<summary>📝 1주차 주간 회고</summary>
+<div markdown="1">
+
+- [[🧾 WEEK 1 팀 회고록|🧾-WEEK-1-팀-회고록]]
+- [[👨🏻‍💻 WEEK 1 개인 회고록 정서린|👨🏻‍💻-WEEK-1-개인-회고록-정서린]]
+- [[👨🏻‍💻 WEEK 1 개인 회고록 정현주|👨🏻‍💻-WEEK-1-개인-회고록-정현주]]
+- [[👨🏻‍💻 WEEK 1 개인 회고록 정현수|👨🏻‍💻-WEEK-1-개인-회고록-정현수]]
+- [[👨🏻‍💻 WEEK 1 개인 회고록 정예슬|👨🏻‍💻-WEEK-1-개인-회고록-정예슬]]
+
+</div>
+</details>
+
+<details>
+<summary>📝 2주차 주간 회고</summary>
+<div markdown="1">
+
+- [[🧾 WEEK 2 팀 회고록|🧾-WEEK-1-팀-회고록]]
+- [[👨🏻‍💻 WEEK 2 개인 회고록 정서린|👨🏻‍💻-WEEK-2-개인-회고록-정서린]]
+- [[👨🏻‍💻 WEEK 2 개인 회고록 정현주|👨🏻‍💻-WEEK-2-개인-회고록-정현주]]
+- [[👨🏻‍💻 WEEK 2 개인 회고록 정현수|👨🏻‍💻-WEEK-2-개인-회고록-정현수]]
+- [[👨🏻‍💻 WEEK 2 개인 회고록 정예슬|👨🏻‍💻-WEEK-2-개인-회고록-정예슬]]
+
+</div>
+</details>
+
 ## 주요링크
 - 노션 페이지 : [링크](https://www.notion.so/2-643cea5b569b4b34b5737cae1371a4bf)
 - Git Commit Message Style : [Git Commit Message Style](https://udacity.github.io/git-styleguide/)
