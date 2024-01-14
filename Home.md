@@ -26,7 +26,7 @@ https://github.com/FRONTENDSCHOOL8/JFAM/wiki/_new
 <summary>📝 2주차 주간 회고</summary>
 <div markdown="2">
 
-- [[🧾 WEEK 2 팀 회고록|🧾-WEEK-1-팀-회고록]]
+- [[🧾 WEEK 2 팀 회고록|🧾-WEEK-2-팀-회고록]]
 - [[👨🏻‍💻 WEEK 2 개인 회고록 정서린|👨🏻‍💻-WEEK-2-개인-회고록-정서린]]
 - [[👨🏻‍💻 WEEK 2 개인 회고록 정현주|👨🏻‍💻-WEEK-2-개인-회고록-정현주]]
 - [[👨🏻‍💻 WEEK 2 개인 회고록 정현수|👨🏻‍💻-WEEK-2-개인-회고록-정현수]]
